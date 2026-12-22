@@ -4,7 +4,7 @@ export default defineConfig({
   worker: defineWorker({
     name: 'attila',
     entrypoint: 'vinext/server/fetch-handler',
-    compatibilityDate: '2026-11-10',
+    compatibilityDate: '2026-12-22',
     observability: {
       enabled: true,
       logs: { enabled: true },
