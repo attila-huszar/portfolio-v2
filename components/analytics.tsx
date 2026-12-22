@@ -3,12 +3,15 @@ import Script from 'next/script'
 export default function Analytics() {
   return (
     <>
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-TNBJK66X1P" />
-      <Script id="google-analytics">{`
+      <Script
+        id="google-tag-manager-script"
+        src="https://www.googletagmanager.com/gtm.js?id=GTM-K9F3BP4Q"
+        strategy="afterInteractive"
+      />
+      <Script id="google-tag-manager" strategy="afterInteractive">{`
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
-        gtag('config', 'G-TNBJK66X1P');
       `}</Script>
     </>
   )
