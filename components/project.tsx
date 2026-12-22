@@ -21,7 +21,7 @@ export default function Project({
     offset: ['0 1', '1.33 1'],
   })
   const scaleProgress = useTransform(scrollYProgress, [0, 1], [0.8, 1])
-  const opacityProgress = useTransform(scrollYProgress, [0, 1], [0.6, 1])
+  const opacityProgress = useTransform(scrollYProgress, [0, 1], [0.8, 1])
 
   return (
     <motion.div
@@ -64,7 +64,7 @@ export default function Project({
           <ul className="mt-4 flex flex-wrap gap-2 sm:mt-auto">
             {tags.map((tag, index) => (
               <li
-                className="rounded-full bg-slate-500 px-3 py-1 text-[0.75rem] tracking-wider text-white uppercase shadow-md select-none dark:bg-gray-800 dark:text-gray-100"
+                className="rounded-full bg-slate-600 px-3 py-1 text-[0.75rem] tracking-wider text-white uppercase shadow-md select-none dark:bg-gray-800 dark:text-gray-100"
                 key={index}
               >
                 {tag}
